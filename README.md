@@ -20,7 +20,6 @@ Home hosts use **private** addresses (`192.168.1.x`), which cannot be routed on 
 | Example host (PC0) | `192.168.1.100` |
 | Web server `ciscolearn.nat.com` | `209.165.200.228` |
 
-![Router status](screenshots/01-router-status.png)
 
 ---
 
@@ -52,13 +51,10 @@ Home hosts use **private** addresses (`192.168.1.x`), which cannot be routed on 
 3. Add a **Complex PDU**: source = one PC, application = **HTTP**, destination = server `ciscolearn.nat.com`, source port = `1000`, **Periodic** with a 120-second interval.
 4. Click **Play** (use *View Previous Events* if the buffer is full).
 
-![Event list](screenshots/02-event-list.png)
 
 ### Part 5: Inspect the packet headers
 1. In the Event List, open the event where **At Device = Wireless Router** (PC0 → Wireless Router).
 2. Compare **Inbound PDU Details** and **Outbound PDU Details**.
-
-![NAT at the router](screenshots/03-nat-osi-model.png)
 
 ---
 
@@ -98,17 +94,6 @@ PC0 192.168.1.100 ──▶ [Router NAT] ──▶ SRC 209.165.200.227 ──▶
 - How to use Simulation mode, filters, and Complex PDUs to inspect headers at each device
 - How ARP, DHCP, and the default gateway take part in the same flow
 
-## Files
-
-```
-.
-├── README.md
-├── examine-nat-wireless-router.pka    # Packet Tracer activity file
-└── screenshots/
-    ├── 01-router-status.png
-    ├── 02-event-list.png
-    └── 03-nat-osi-model.png
-```
 
 ## Source
 
